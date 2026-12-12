@@ -12,44 +12,44 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Lenia =====
-[1]Lenia       |19:16:17 | 11-12-2026| login OK @leniamayasari | score=4450 rank=1121
-[1]Lenia       |19:16:17 | 11-12-2026| serverTime=2026-12-11T19:16:17.000Z local=2026-12-11T19:16:17.720Z
+[1]Lenia       |17:56:20 | 12-12-2026| login OK @leniamayasari | score=4520 rank=1065
+[1]Lenia       |17:56:20 | 12-12-2026| serverTime=2026-12-12T17:56:20.000Z local=2026-12-12T17:56:20.944Z
 --> [1]Lenia menjalankan: Claim Daily
-[1]Lenia       |19:16:20 | 11-12-2026| daily: OK +10 poin score=4460
+[1]Lenia       |17:56:23 | 12-12-2026| daily: OK +10 poin score=4530
 --> [1]Lenia menjalankan: Auto All Tasks (6 pending)
-[1]Lenia       |19:16:22 | 11-12-2026| [1/6] c5dff9c5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/leniamayasari/status/2131467646607635694
-[1]Lenia       |19:16:22 | 11-12-2026| delay 10s...
-[1]Lenia       |19:16:34 | 11-12-2026| [2/6] 401d2268 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/leniamayasari/status/2131467750445450878
-[1]Lenia       |19:16:34 | 11-12-2026| delay 10s...
-[1]Lenia       |19:16:47 | 11-12-2026| [3/6] 23c50faa (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/leniamayasari/status/2131467633184224411
-[1]Lenia       |19:16:47 | 11-12-2026| delay 10s...
-[1]Lenia       |19:17:02 | 11-12-2026| [4/6] c219f785 (reply) verify GAGAL http=503 resp={"error":"ただいま混み合っています。少し待ってからもう一度お試しください。"} | proof=https://x.com/leniamayasari/status/2131467686534795102
-[1]Lenia       |19:17:02 | 11-12-2026| delay 10s...
-[1]Lenia       |19:17:16 | 11-12-2026| [5/6] aeefe01a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/leniamayasari/status/2131467829577445660
-[1]Lenia       |19:17:16 | 11-12-2026| delay 10s...
-[1]Lenia       |19:17:28 | 11-12-2026| [6/6] 820ce704 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213143039629873 | proof=https://x.com/leniamayasari/status/2131467981933300137
-[1]Lenia       |19:17:28 | 11-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Lenia       |19:17:30 | 11-12-2026| [1/1] c5dff9c5 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"c5dff9c5-54e6-461d-a68b-8b2d06fb58ce","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131430396298735 | proof=https://x.com/leniamayasari/status/2131467844054654330
+[1]Lenia       |17:56:26 | 12-12-2026| [1/6] c2d23f78 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c2d23f78-3ebc-4300-9fba-ecc5f9399f50","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177887796196 | proof=https://x.com/leniamayasari/status/2131810042108424604
+[1]Lenia       |17:56:26 | 12-12-2026| delay 10s...
+[1]Lenia       |17:56:39 | 12-12-2026| [2/6] f1ce7e3e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c2d23f78-3ebc-4300-9fba-ecc5f9399f50","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177887796196 | proof=https://x.com/leniamayasari/status/2131810135516959872
+[1]Lenia       |17:56:39 | 12-12-2026| delay 10s...
+[1]Lenia       |17:56:52 | 12-12-2026| [3/6] 85cf0b4f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c2d23f78-3ebc-4300-9fba-ecc5f9399f50","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177887796196 | proof=https://x.com/leniamayasari/status/2131810150551492192
+[1]Lenia       |17:56:52 | 12-12-2026| delay 10s...
+[1]Lenia       |17:57:04 | 12-12-2026| [4/6] 25db5148 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c2d23f78-3ebc-4300-9fba-ecc5f9399f50","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177887796196 | proof=https://x.com/leniamayasari/status/2131810048927551466
+[1]Lenia       |17:57:04 | 12-12-2026| delay 10s...
+[1]Lenia       |17:57:17 | 12-12-2026| [5/6] c2210f9a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c2d23f78-3ebc-4300-9fba-ecc5f9399f50","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177887796196 | proof=https://x.com/leniamayasari/status/2131810203811984603
+[1]Lenia       |17:57:17 | 12-12-2026| delay 10s...
+[1]Lenia       |17:57:29 | 12-12-2026| [6/6] 5aa2fdb3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"c2d23f78-3ebc-4300-9fba-ecc5f9399f50","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213177887796196 | proof=https://x.com/leniamayasari/status/2131810321632455752
+[1]Lenia       |17:57:29 | 12-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Lenia       |17:57:32 | 12-12-2026| [1/1] c2d23f78 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"c2d23f78-3ebc-4300-9fba-ecc5f9399f50","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2131778877961966 | proof=https://x.com/leniamayasari/status/2131810294145374974
 --> [1]Lenia menjalankan: Watch Anime
-[1]Lenia       |19:17:30 | 11-12-2026| watch: semua video sudah completed
+[1]Lenia       |17:57:33 | 12-12-2026| watch: semua video sudah completed
 --> [1]Lenia menjalankan: Read Article
-[1]Lenia       |19:17:31 | 11-12-2026| news: 38/38 artikel selesai dibaca
-[1]Lenia       |19:17:32 | 11-12-2026| mint eligibility: {"userId":"2011455658097586178","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@leniamayasari","status":"submitted","revision":"20c916a8-539d-47e3-83f6-e4a2fcbf
-[1]Lenia       |19:17:32 | 11-12-2026| news: semua artikel sudah dibaca
+[1]Lenia       |17:57:33 | 12-12-2026| news: 38/38 artikel selesai dibaca
+[1]Lenia       |17:57:35 | 12-12-2026| mint eligibility: {"userId":"2011455658097586178","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@leniamayasari","status":"submitted","revision":"20c916a8-539d-47e3-83f6-e4a2fcbf
+[1]Lenia       |17:57:35 | 12-12-2026| news: semua artikel sudah dibaca
 --> [1]Lenia menjalankan: Quiz Anime
 --> [1]Lenia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Lenia       |19:17:33 | 11-12-2026| music: kedua misi sudah tercapai, stop
-[1]Lenia       |19:17:33 | 11-12-2026| mission music-listens-10: sudah diklaim
-[1]Lenia       |19:17:33 | 11-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lenia       |19:17:33 | 11-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lenia       |17:57:37 | 12-12-2026| music: kedua misi sudah tercapai, stop
+[1]Lenia       |17:57:37 | 12-12-2026| mission music-listens-10: sudah diklaim
+[1]Lenia       |17:57:37 | 12-12-2026| mission music-minutes-30: sudah diklaim
+[1]Lenia       |17:57:37 | 12-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lenia menjalankan: Claim Missions
-[1]Lenia       |19:17:33 | 11-12-2026| mission music-listens-10: sudah diklaim
-[1]Lenia       |19:17:33 | 11-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lenia       |19:17:33 | 11-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lenia       |17:57:38 | 12-12-2026| mission music-listens-10: sudah diklaim
+[1]Lenia       |17:57:38 | 12-12-2026| mission music-minutes-30: sudah diklaim
+[1]Lenia       |17:57:38 | 12-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Lenia menjalankan: Check Eligibility
 
 --- eligibility [1]Lenia ---
-  @leniamayasari | score=4450 rank=1121
+  @leniamayasari | score=4520 rank=1065
   tasks    [#####---------------] 2/8
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -61,17 +61,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Lenia menjalankan: Read Manga
-[1]Lenia       |19:17:34 | 11-12-2026| manga: 0/13 chapter belum completed
+[1]Lenia       |17:57:41 | 12-12-2026| manga: 0/13 chapter belum completed
 --> [1]Lenia menjalankan: Get Gift
-[1]Lenia       |19:17:37 | 11-12-2026| gift: 3/12 belum diterima
-[1]Lenia       |19:17:38 | 11-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lenia       |19:17:41 | 11-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lenia       |19:17:44 | 11-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lenia       |17:57:44 | 12-12-2026| gift: 3/12 belum diterima
+[1]Lenia       |17:57:45 | 12-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lenia       |17:57:49 | 12-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lenia       |17:57:51 | 12-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Lenia menjalankan: Setup Profile
-[1]Lenia       |19:17:47 | 11-12-2026| profile: bio="https://x.com/leniamayasari" fav=kagura rewardAt=1791806887
-[1]Lenia       |19:17:47 | 11-12-2026| profile: bonus sudah diklaim, skip
+[1]Lenia       |17:57:54 | 12-12-2026| profile: bio="https://x.com/leniamayasari" fav=kagura rewardAt=1791806887
+[1]Lenia       |17:57:54 | 12-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Lenia menjalankan: Bind Wallet
-[1]Lenia       |19:17:48 | 11-12-2026| wallet: sudah terikat Gu6PuheEdD... (solana)
+[1]Lenia       |17:57:55 | 12-12-2026| wallet: sudah terikat Gu6PuheEdD... (solana)
 
 == RINGKASAN ==
-- Lenia: daily=claimed | tasks OK 6/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Lenia: daily=claimed | tasks OK 7/7 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
