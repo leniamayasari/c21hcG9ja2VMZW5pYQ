@@ -12,43 +12,39 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Lenia =====
-[1]Lenia       |07:50:00 | 31-12-2026| login OK @leniamayasari | score=5230 rank=710
-[1]Lenia       |07:50:00 | 31-12-2026| serverTime=2026-12-31T07:49:59.000Z local=2026-12-31T07:50:00.050Z
+[1]Lenia       |07:59:56 | 01-01-2027| login OK @leniamayasari | score=5290 rank=675
+[1]Lenia       |07:59:56 | 01-01-2027| serverTime=2027-01-01T07:59:55.000Z local=2027-01-01T07:59:56.198Z
 --> [1]Lenia menjalankan: Claim Daily
-[1]Lenia       |07:50:01 | 31-12-2026| daily: OK +10 poin score=5240
---> [1]Lenia menjalankan: Auto All Tasks (5 pending)
-[1]Lenia       |07:50:02 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/leniamayasari/status/2138542775564154421
-[1]Lenia       |07:50:02 | 31-12-2026| delay 10s...
-[1]Lenia       |07:50:14 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/leniamayasari/status/2138542856888944552
-[1]Lenia       |07:50:14 | 31-12-2026| delay 10s...
-[1]Lenia       |07:50:26 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/leniamayasari/status/2138542883528164262
-[1]Lenia       |07:50:26 | 31-12-2026| delay 10s...
-[1]Lenia       |07:50:38 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/leniamayasari/status/2138542900172724087
-[1]Lenia       |07:50:38 | 31-12-2026| delay 10s...
-[1]Lenia       |07:50:50 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/leniamayasari/status/2138542966533830583
-[1]Lenia       |07:50:50 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Lenia       |07:50:52 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/leniamayasari/status/2138542757288133301
+[1]Lenia       |07:59:57 | 01-01-2027| daily: OK +10 poin score=5300
+--> [1]Lenia menjalankan: Auto All Tasks (3 pending)
+[1]Lenia       |07:59:59 | 01-01-2027| [1/3] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/leniamayasari/status/2138907781207832038
+[1]Lenia       |07:59:59 | 01-01-2027| delay 10s...
+[1]Lenia       |08:00:11 | 01-01-2027| [2/3] f2666c8f (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/leniamayasari/status/2138907824671268407
+[1]Lenia       |08:00:11 | 01-01-2027| delay 10s...
+[1]Lenia       |08:00:23 | 01-01-2027| [3/3] 5173f730 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213883334522848 | proof=https://x.com/leniamayasari/status/2138907891696434381
+[1]Lenia       |08:00:23 | 01-01-2027| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Lenia       |08:00:24 | 01-01-2027| [1/1] e5a8797e (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"e5a8797e-cb39-4633-8f9d-19b5660e85d8","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138833345228488 | proof=https://x.com/leniamayasari/status/2138907803748667531
 --> [1]Lenia menjalankan: Watch Anime
-[1]Lenia       |07:50:52 | 31-12-2026| watch: semua video sudah completed
+[1]Lenia       |08:00:24 | 01-01-2027| watch: semua video sudah completed
 --> [1]Lenia menjalankan: Read Article
-[1]Lenia       |07:50:52 | 31-12-2026| news: 38/38 artikel selesai dibaca
-[1]Lenia       |07:50:53 | 31-12-2026| mint eligibility: {"userId":"2011455658097586178","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@leniamayasari","status":"submitted","revision":"20c916a8-539d-47e3-83f6-e4a2fcbf
-[1]Lenia       |07:50:53 | 31-12-2026| news: semua artikel sudah dibaca
+[1]Lenia       |08:00:25 | 01-01-2027| news: 38/38 artikel selesai dibaca
+[1]Lenia       |08:00:26 | 01-01-2027| mint eligibility: {"userId":"2011455658097586178","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@leniamayasari","status":"submitted","revision":"20c916a8-539d-47e3-83f6-e4a2fcbf
+[1]Lenia       |08:00:26 | 01-01-2027| news: semua artikel sudah dibaca
 --> [1]Lenia menjalankan: Quiz Anime
 --> [1]Lenia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Lenia       |07:50:54 | 31-12-2026| music: kedua misi sudah tercapai, stop
-[1]Lenia       |07:50:55 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Lenia       |07:50:55 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lenia       |07:50:55 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lenia       |08:00:27 | 01-01-2027| music: kedua misi sudah tercapai, stop
+[1]Lenia       |08:00:28 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Lenia       |08:00:28 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Lenia       |08:00:28 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Lenia menjalankan: Claim Missions
-[1]Lenia       |07:50:55 | 31-12-2026| mission music-listens-10: sudah diklaim
-[1]Lenia       |07:50:55 | 31-12-2026| mission music-minutes-30: sudah diklaim
-[1]Lenia       |07:50:55 | 31-12-2026| mission anime-completed-3: sudah diklaim
+[1]Lenia       |08:00:28 | 01-01-2027| mission music-listens-10: sudah diklaim
+[1]Lenia       |08:00:28 | 01-01-2027| mission music-minutes-30: sudah diklaim
+[1]Lenia       |08:00:28 | 01-01-2027| mission anime-completed-3: sudah diklaim
 --> [1]Lenia menjalankan: Check Eligibility
 
 --- eligibility [1]Lenia ---
-  @leniamayasari | score=5230 rank=710
-  tasks    [##########----------] 5/10
+  @leniamayasari | score=5290 rank=675
+  tasks    [###########---------] 4/7
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Lenia menjalankan: Read Manga
-[1]Lenia       |07:50:57 | 31-12-2026| manga: 0/13 chapter belum completed
+[1]Lenia       |08:00:30 | 01-01-2027| manga: 0/13 chapter belum completed
 --> [1]Lenia menjalankan: Get Gift
-[1]Lenia       |07:50:59 | 31-12-2026| gift: 3/12 belum diterima
-[1]Lenia       |07:51:00 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lenia       |07:51:02 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Lenia       |07:51:05 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lenia       |08:00:32 | 01-01-2027| gift: 3/12 belum diterima
+[1]Lenia       |08:00:33 | 01-01-2027| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lenia       |08:00:35 | 01-01-2027| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Lenia       |08:00:38 | 01-01-2027| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Lenia menjalankan: Setup Profile
-[1]Lenia       |07:51:07 | 31-12-2026| profile: bio="https://x.com/leniamayasari" fav=kagura rewardAt=1791806887
-[1]Lenia       |07:51:07 | 31-12-2026| profile: bonus sudah diklaim, skip
+[1]Lenia       |08:00:40 | 01-01-2027| profile: bio="https://x.com/leniamayasari" fav=kagura rewardAt=1791806887
+[1]Lenia       |08:00:40 | 01-01-2027| profile: bonus sudah diklaim, skip
 --> [1]Lenia menjalankan: Bind Wallet
-[1]Lenia       |07:51:08 | 31-12-2026| wallet: sudah terikat Gu6PuheEdD... (solana)
+[1]Lenia       |08:00:41 | 01-01-2027| wallet: sudah terikat Gu6PuheEdD... (solana)
 
 == RINGKASAN ==
-- Lenia: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Lenia: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
